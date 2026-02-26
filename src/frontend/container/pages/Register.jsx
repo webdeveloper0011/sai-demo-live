@@ -87,6 +87,8 @@ const Register = () => {
         try { sessionStorage.setItem('prefill', JSON.stringify({ email, password })) } catch (e) {}
         setSubmitting(false)
         resetForm()
+        // show a confirmation popup to the user
+        alert('Registration successful! You can now log in.')
         navigate('/')
     };
 
